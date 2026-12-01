@@ -1,2 +1,2 @@
-Last update (Baku time): 30.11.2026 20:00:30 (Baku time)
+Last update (Baku time): 01.12.2026 10:39:03 (Baku time)
 # ambulance-real-time-navigation
